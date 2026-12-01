@@ -12,13 +12,15 @@ interface EditorialImageProps {
   polaroid?: boolean;
 }
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const ASSETS = {
-  heroLab: '/src/assets/images/hero_robotics_lab_1796055380166.jpg',
-  anushkaPottery: '/assets/aistudio/image_0eb8ae94.jpeg',
-  workbench: '/src/assets/images/experiment_workbench_1796055381357.jpg',
-  londonVenue: '/src/assets/images/london_event_venue_1796055381010.jpg',
-  manufacturing: '/src/assets/images/manufacturing_precision_1796055382293.jpg',
-  fieldNotes: '/src/assets/images/editorial_field_notes_1796055383103.jpg',
+  heroLab: `${BASE_URL}src/assets/images/hero_robotics_lab_1796055380166.jpg`,
+  anushkaPottery: `${BASE_URL}assets/aistudio/image_0eb8ae94.jpeg`,
+  workbench: `${BASE_URL}src/assets/images/experiment_workbench_1796055381357.jpg`,
+  londonVenue: `${BASE_URL}src/assets/images/london_event_venue_1796055381010.jpg`,
+  manufacturing: `${BASE_URL}src/assets/images/manufacturing_precision_1796055382293.jpg`,
+  fieldNotes: `${BASE_URL}src/assets/images/editorial_field_notes_1796055383103.jpg`,
 } as const;
 
 export const EditorialImage: React.FC<EditorialImageProps> = ({
