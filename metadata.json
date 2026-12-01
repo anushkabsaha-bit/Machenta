@@ -1,0 +1,6 @@
+{
+  "name": "The Machenta Field Notes",
+  "description": "An independent Community & Growth portfolio by Anushka Saha for Machenta: experiments, London events, and participatory robotics culture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

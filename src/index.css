@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ink: #171717;
+  --color-cream: #F2EBDD;
+  --color-beige: #E8DFCE;
+  --color-orange: #D94B2B;
+  --color-muted: #89867E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F2EBDD;
+    color: #171717;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #F2EBDD;
+    color: #171717;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #D94B2B;
+    color: #FFFFFF;
+  }
+}
+
+.font-display {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.font-mono-tech {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-grain {
+  background-image: radial-gradient(rgba(23, 23, 23, 0.05) 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+.notebook-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 31px,
+    rgba(23, 23, 23, 0.09) 31px,
+    rgba(23, 23, 23, 0.09) 32px
+  );
+}
+
+.marker-highlight {
+  background: linear-gradient(180deg, transparent 58%, rgba(217, 75, 43, 0.24) 58%, rgba(217, 75, 43, 0.24) 92%, transparent 92%);
+  padding: 0 0.15em;
+}
+
+.polaroid-shadow {
+  box-shadow: 6px 8px 0px rgba(23, 23, 23, 0.9);
+}
+
+.scrapbook-shadow {
+  box-shadow: 4px 4px 0px #171717;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
